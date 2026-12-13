@@ -12,7 +12,7 @@
 
 - 💬 Ask me about **Cyber security and Python programming**
 
-- 📫 How to reach me **ostekok3c@gmail.com**
+- 📫 How to reach me **basil.j.paynter@gmail.com**
 
 - 📄 Know about my experiences [https://www.linkedin.com/in/basil-junior-paynter-bba237238/](https://www.linkedin.com/in/basil-junior-paynter-bba237238/)
 
