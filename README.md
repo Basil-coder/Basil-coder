@@ -2,7 +2,7 @@
 
 <img align= "center" src="https://indoanalytica.com/static/images/bannerr.gif">
 
-<h3 align="center">A passionate frontend developer & Cybersecurity enthusiast</h3>
+<h3 align="center">Security operations · Python · SQL · Frontend development</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=basil-coder&label=Profile%20views&color=0e75b6&style=flat" alt="basil-coder" /> </p>
 
@@ -10,7 +10,21 @@
 
 <p align="left"> <a href="https://twitter.com/lofiikid" target="blank"><img src="https://img.shields.io/twitter/follow/lofiikid?logo=twitter&style=for-the-badge" alt="lofiikid" /></a> </p>
 
-- 💬 Ask me about **Cyber security and Python programming**
+## Security operations portfolio · SC-200
+
+I build and test detection logic with Microsoft Sentinel, KQL, Python and PowerShell. These three independent labs are complete. The repositories are private.
+
+| Project | What I validated |
+| --- | --- |
+| Microsoft Sentinel SOC | Built three Azure activity detections, investigated duplicate alerts and tested automated tagging, assignment and investigation tasks. |
+| Identity threat hunting | Combined manual Entra sign-in review with synthetic KQL exercises. A rolling window caught a pattern that fixed time buckets missed. |
+| Windows incident response | Correlated Windows events, documented evidence handling and built a reproducible Python replay using synthetic records. |
+
+## Database projects · DP-800 roadmap
+
+Planned work covers a vehicle dealership database, a secure service desk database and AI-assisted knowledge search using Microsoft SQL.
+
+- 💬 Ask me about **security operations, Python and KQL**
 
 - 📫 How to reach me **basil.j.paynter@gmail.com**
 
