@@ -24,7 +24,9 @@ I build and test detection logic with Microsoft Sentinel, KQL, Python and PowerS
 
 **Completed · Automotive Dealership Management System** — Built a SQL Server 2025 lab with synthetic inventory, transactional sales, audit logging and role-based reporting. Reconciled 600 sales across five branches and 15 sales representatives. A covering index reduced logical reads from 21 to 2 for the tested inventory query.
 
-**Planned** · Secure service desk database and AI-assisted knowledge search using Microsoft SQL.
+**Completed · Secure Enterprise IT Service Desk** — Built a SQL Server 2025 lab with 10,000 synthetic tickets, SLA reporting and automated escalation. Tested row-level security, email masking and 18 role permissions. A filtered index reduced logical reads from 134 to 3 for the critical ticket queue. All 20 final checks passed.
+
+**Planned** · AI-assisted knowledge search using Microsoft SQL.
 
 - 💬 Ask me about **security operations, Python and KQL**
 
