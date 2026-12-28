@@ -20,9 +20,11 @@ I build and test detection logic with Microsoft Sentinel, KQL, Python and PowerS
 | Identity threat hunting | Combined manual Entra sign-in review with synthetic KQL exercises. A rolling window caught a pattern that fixed time buckets missed. |
 | Windows incident response | Correlated Windows events, documented evidence handling and built a reproducible Python replay using synthetic records. |
 
-## Database projects · DP-800 roadmap
+## Database projects · DP-800
 
-Planned work covers a vehicle dealership database, a secure service desk database and AI-assisted knowledge search using Microsoft SQL.
+**Completed · Automotive Dealership Management System** — Built a SQL Server 2025 lab with synthetic inventory, transactional sales, audit logging and role-based reporting. Reconciled 600 sales across five branches and 15 sales representatives. A covering index reduced logical reads from 21 to 2 for the tested inventory query.
+
+**Planned** · Secure service desk database and AI-assisted knowledge search using Microsoft SQL.
 
 - 💬 Ask me about **security operations, Python and KQL**
 
