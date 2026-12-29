@@ -1,38 +1,37 @@
-<h1 align="center">Hey welcome to the Basil_Coder Dojo</h1>
+# Basil Jr. Koketso Paynter
 
-<img align= "center" src="https://indoanalytica.com/static/images/bannerr.gif">
+**Security operations and IT support** · Pretoria, South Africa
 
-<h3 align="center">Security operations · Python · SQL · Frontend development</h3>
+I’ve worked in junior SOC monitoring, help desk support and endpoint troubleshooting. My independent projects explore how to detect suspicious sign-ins, manage service desk workloads and find relevant support articles.
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=basil-coder&label=Profile%20views&color=0e75b6&style=flat" alt="basil-coder" /> </p>
+[LinkedIn](https://www.linkedin.com/in/basil-junior-paynter-bba237238/) · [Email](mailto:basil.j.paynter@gmail.com)
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=basil-coder" alt="basil-coder" /></a> </p>
+## Security operations
 
-<p align="left"> <a href="https://twitter.com/lofiikid" target="blank"><img src="https://img.shields.io/twitter/follow/lofiikid?logo=twitter&style=for-the-badge" alt="lofiikid" /></a> </p>
+| Project | What I tested |
+|---|---|
+| **Enterprise SOC** | Validated three Microsoft Sentinel detections and tested automated incident tagging, assignment and investigation tasks. |
+| **Identity threat hunting** | Used a rolling KQL window to catch five authentication failures missed by fixed time buckets. Cross-checked the results in Python with 19 passing checks. |
+| **Windows incident response** | Correlated four privileged logons with Windows security events in PowerShell. Verified the exported log and documented 14 timeline entries for handover. |
 
-## Security operations portfolio · SC-200
+## Database engineering and AI
 
-I build and test detection logic with Microsoft Sentinel, KQL, Python and PowerShell. These three independent labs are complete. The repositories are private.
+| Project | What I measured |
+|---|---|
+| **Secure IT service desk** | Tested 18 role permissions and validated escalation without duplicates across 10,000 synthetic tickets. A filtered index cut logical reads from 134 to 3 for the critical queue. |
+| **Automotive dealership** | Reconciled 600 sales across five branches and tested competing sales in two SQL sessions. A covering index reduced inventory query reads from 21 to 2. |
+| **AI knowledge retrieval** | Built a local Python and SQL Server search tool. MiniLM ranked the correct article first for 23 of 24 synthetic questions, compared with 20 for BM25. |
 
-| Project | What I validated |
-| --- | --- |
-| Microsoft Sentinel SOC | Built three Azure activity detections, investigated duplicate alerts and tested automated tagging, assignment and investigation tasks. |
-| Identity threat hunting | Combined manual Entra sign-in review with synthetic KQL exercises. A rolling window caught a pattern that fixed time buckets missed. |
-| Windows incident response | Correlated Windows events, documented evidence handling and built a reproducible Python replay using synthetic records. |
+In a separate answer test, neither Qwen draft passed validation. The tool displayed two cited articles and declined one unsupported request.
 
-## Database projects · DP-800
+These six labs are documented in private repositories. The query measurements describe logical reads on the lab datasets.
 
-**Completed · Automotive Dealership Management System** — Built a SQL Server 2025 lab with synthetic inventory, transactional sales, audit logging and role-based reporting. Reconciled 600 sales across five branches and 15 sales representatives. A covering index reduced logical reads from 21 to 2 for the tested inventory query.
+## Microsoft credentials
 
-**Completed · Secure Enterprise IT Service Desk** — Built a SQL Server 2025 lab with 10,000 synthetic tickets, SLA reporting and automated escalation. Tested row-level security, email masking and 18 role permissions. A filtered index reduced logical reads from 134 to 3 for the critical ticket queue. All 20 final checks passed.
+Security Operations Analyst Associate (SC-200) · SQL AI Developer Associate (DP-800) · Security, Compliance, and Identity Fundamentals (SC-900)
 
-**Completed · AI-Powered Knowledge Retrieval** — Built a local IT support search tool using Python, MiniLM and SQL Server 2025. On 24 synthetic questions, MiniLM ranked the correct article first 23 times, compared with 20 for BM25. In three answer tests, the system returned two cited articles through fallback and declined one unsupported question. Neither Qwen draft passed validation.
-
-- 💬 Ask me about **security operations, Python and KQL**
-
-- 📫 How to reach me **basil.j.paynter@gmail.com**
-
-- 📄 Know about my experiences [https://www.linkedin.com/in/basil-junior-paynter-bba237238/](https://www.linkedin.com/in/basil-junior-paynter-bba237238/)
+<details>
+<summary>More tools, interests and GitHub activity</summary>
 
 - ⚡ Fun fact **I love gaming**
 
@@ -53,4 +52,7 @@ I build and test detection logic with Microsoft Sentinel, KQL, Python and PowerS
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=basil-coder&" alt="basil-coder" /></p>
 
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=basil-coder&label=Profile%20views&color=0e75b6&style=flat" alt="basil-coder" /> </p>
+<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=basil-coder" alt="basil-coder" /></a> </p>
 
+</details>
