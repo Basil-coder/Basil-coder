@@ -26,7 +26,7 @@ I build and test detection logic with Microsoft Sentinel, KQL, Python and PowerS
 
 **Completed · Secure Enterprise IT Service Desk** — Built a SQL Server 2025 lab with 10,000 synthetic tickets, SLA reporting and automated escalation. Tested row-level security, email masking and 18 role permissions. A filtered index reduced logical reads from 134 to 3 for the critical ticket queue. All 20 final checks passed.
 
-**Planned** · AI-assisted knowledge search using Microsoft SQL.
+**Completed · AI-Powered Knowledge Retrieval** — Built a local IT support search tool using Python, MiniLM and SQL Server 2025. On 24 synthetic questions, MiniLM ranked the correct article first 23 times, compared with 20 for BM25. In three answer tests, the system returned two cited articles through fallback and declined one unsupported question. Neither Qwen draft passed validation.
 
 - 💬 Ask me about **security operations, Python and KQL**
 
